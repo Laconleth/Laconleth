@@ -49,5 +49,5 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/16-t13_social-aura-social.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/16-t13_social-aura-social-light.svg" /><img src="./assets/16-t13_social-aura-social.svg" width="860" alt="Keep the Story Moving" /></picture>
+  <a href="https://github.com/Laconleth?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/16-t13_social-aura-social-1.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/16-t13_social-aura-social-1-light.svg" /><img src="./assets/16-t13_social-aura-social-1.svg" width="50%" alt="GitHub" /></picture></a><a href="https://github.com/Laconleth"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/16-t13_social-aura-social-2.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/16-t13_social-aura-social-2-light.svg" /><img src="./assets/16-t13_social-aura-social-2.svg" width="50%" alt="GOOGLE PLAY PapuWatch" /></picture></a>
 </p>
