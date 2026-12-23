@@ -8,7 +8,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/03-t08_projects-riso-head-repos.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/03-t08_projects-riso-head-repos-light.svg" /><img src="./assets/03-t08_projects-riso-head-repos.svg" width="100%" alt="Plate 01 Selected Repositories" /></picture></p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/04-t08_projects-riso-card-01.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/04-t08_projects-riso-card-01-light.svg" /><img src="./assets/04-t08_projects-riso-card-01.svg" width="48.5%" alt="—" /></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/04-t08_projects-riso-card-01.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/04-t08_projects-riso-card-01-light.svg" /><img src="./assets/04-t08_projects-riso-card-01.svg" width="48.5%" alt="Laconleth" /></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/05-t08_projects-riso-card-02.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/05-t08_projects-riso-card-02-light.svg" /><img src="./assets/05-t08_projects-riso-card-02.svg" width="48.5%" alt="—" /></picture>
 </p>
 <p align="center">
